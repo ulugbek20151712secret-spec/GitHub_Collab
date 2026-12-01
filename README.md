@@ -11,16 +11,7 @@
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tilda](https://img.shields.io/badge/Tilda-000000?style=for-the-badge)
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2b2b2e"/>
-      <stop offset="1" stop-color="#000000"/>
-    </linearGradient>
-  </defs>
-  <rect width="128" height="128" rx="28" fill="url(#g)"/>
-  <path d="M30 40h68v16H72v38H56V56H30z" fill="#ffffff"/>
-<metadata>
+<img src="assets/tilda-badge.svg" alt="Tilda" height="28" />
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
@@ -79,7 +70,7 @@
       <sub>Responsiv interfeys</sub>
     </td>
     <td align="center" width="160">
-      <img src="assets/tilda.svg" width="72" height="72" alt="Tilda" />
+      <img src="assets/tilda.png" width="72" height="72" alt="Tilda" />
       <br><br>
       <b>Tilda</b>
       <br>
